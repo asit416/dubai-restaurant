@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Golden Triangle Restaurant | Abu Dhabi</title>
+  <meta
+    name="description"
+    content="Golden Triangle Restaurant in Abu Dhabi on Alsala Rd, Um Laylah. Fresh milk tea, Indian snacks, mix grilled chicken, biryani. Call now and visit today."
+  />
+  <meta
+    name="keywords"
+    content="restaurant in Abu Dhabi, highway restaurant, Indian food Abu Dhabi, milk tea, grilled chicken, biryani"
+  />
+  <meta name="theme-color" content="#0e0a06" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a href="tel:+971501234567" class="sticky-call" aria-label="Call Golden Triangle Restaurant">
+    Call Now
+  </a>
+  <a
+    href="https://wa.me/971501234567?text=Hi%20Golden%20Triangle%20Restaurant%2C%20I%20want%20to%20enquire%20about%20today%27s%20menu."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="sticky-whatsapp"
+    aria-label="Chat on WhatsApp"
+  >
+    WhatsApp
+  </a>
+
+  <header class="site-header glass">
+    <div class="container nav-wrap">
+      <div class="brand">Golden Triangle Restaurant</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">Menu</button>
+      <button class="lang-toggle btn btn-ghost" id="langToggle" aria-label="Switch language">AR</button>
+      <nav id="navMenu">
+        <a href="#home" data-i18n="nav.home">Home</a>
+        <a href="#menu" data-i18n="nav.menu">Menu</a>
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#reviews" data-i18n="nav.reviews">Reviews</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-3d-bg">
+        <div class="orb orb-gold"></div>
+        <div class="orb orb-fire"></div>
+        <div class="orb orb-steam"></div>
+        <canvas id="embersCanvas" aria-hidden="true"></canvas>
+      </div>
+      <div class="container hero-content">
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">Abu Dhabi | Alsala Rd, Um Laylah</p>
+        <h1 class="reveal" data-i18n="hero.title">Authentic Taste on the Highway</h1>
+        <p class="lead reveal" data-i18n="hero.subtitle">
+          Fresh Milk Tea, Indian Snacks, Mix Grilled Chicken - crafted fast, served hot, and made for travelers and families.
+        </p>
+        <div class="hero-cta reveal">
+          <a href="tel:+971501234567" class="btn btn-gold" data-i18n="cta.callNow">Call Now</a>
+          <a href="#menu" class="btn btn-ghost" data-i18n="cta.viewMenu">View Menu</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <h2 class="section-title reveal" data-i18n="menu.title">Signature Items</h2>
+        <p class="section-sub reveal" data-i18n="menu.sub">Cinematic flavor in every bite and sip.</p>
+        <div class="cards-grid">
+          <article class="food-card reveal">
+            <div class="food-card-glow"></div>
+            <h3>Fresh Milk Chai</h3>
+            <p>Slow-brewed tea with rich milk texture and fragrant spice notes.</p>
+          </article>
+          <article class="food-card reveal">
+            <div class="food-card-glow"></div>
+            <h3>Chicken Samosa</h3>
+            <p>Crispy shell, juicy spiced filling, made fresh throughout the day.</p>
+          </article>
+          <article class="food-card reveal">
+            <div class="food-card-glow"></div>
+            <h3>Mix Grilled Chicken</h3>
+            <p>Charred perfection with smoky marinade, tender inside, bold outside.</p>
+          </article>
+          <article class="food-card reveal">
+            <div class="food-card-glow"></div>
+            <h3>Biryani</h3>
+            <p>Layered rice, aromatic masala, and deep flavor in every serving.</p>
+          </article>
+        </div>
+        <div class="price-menu reveal glass">
+          <h3 data-i18n="prices.title">Popular Menu & Prices</h3>
+          <div class="price-grid">
+            <p><span data-i18n="item.tea">Fresh Milk Chai</span><strong>AED 5</strong></p>
+            <p><span data-i18n="item.samosa">Chicken Samosa</span><strong>AED 4</strong></p>
+            <p><span data-i18n="item.grill">Mix Grilled Chicken</span><strong>AED 24</strong></p>
+            <p><span data-i18n="item.biryani">Chicken Biryani</span><strong>AED 14</strong></p>
+            <p><span data-i18n="item.paratha">Paratha Roll</span><strong>AED 9</strong></p>
+            <p><span data-i18n="item.combo">Highway Combo Meal</span><strong>AED 29</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <h2 class="section-title reveal">Why Guests Keep Coming Back</h2>
+        <div class="about-grid">
+          <div class="about-point reveal glass">
+            <h3>Prime Highway Spot</h3>
+            <p>Easy stop on Alsala Rd for quick meals, tea breaks, and late-night cravings.</p>
+          </div>
+          <div class="about-point reveal glass">
+            <h3>Clean During Rush Hours</h3>
+            <p>Consistent hygiene standards maintained even at peak service times.</p>
+          </div>
+          <div class="about-point reveal glass">
+            <h3>Family-Friendly Seating</h3>
+            <p>Comfortable space for families and groups with welcoming service.</p>
+          </div>
+          <div class="about-point reveal glass">
+            <h3>Quick Service</h3>
+            <p>Fast turnaround designed for travelers and guests on tight schedules.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section reviews-section">
+      <div class="container">
+        <h2 class="section-title reveal" data-i18n="reviews.title">Guest Reviews</h2>
+        <p class="section-sub reveal" data-i18n="reviews.sub">Trusted by local diners and highway travelers.</p>
+        <div class="rating-chip reveal" aria-label="Average rating 4 out of 5">★★★★☆ 4.0 Rating</div>
+        <div class="reviews-carousel" id="reviewsCarousel">
+          <div class="review-track">
+            <article class="review-card">
+              <p class="stars">★★★★☆</p>
+              <p>"Perfect tea stop on the highway. Chai is always fresh and hot."</p>
+              <h4>- Imran K.</h4>
+            </article>
+            <article class="review-card">
+              <p class="stars">★★★★☆</p>
+              <p>"Mix grilled chicken was juicy and flavorful. Service was very quick."</p>
+              <h4>- Nabeela R.</h4>
+            </article>
+            <article class="review-card">
+              <p class="stars">★★★★☆</p>
+              <p>"Clean place, family seating, and excellent samosas. Great value."</p>
+              <h4>- Farhan A.</h4>
+            </article>
+            <article class="review-card">
+              <p class="stars">★★★★☆</p>
+              <p>"Stopped late night, still got fresh biryani and tea. Highly recommended."</p>
+              <h4>- Salim M.</h4>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section conversion-strip">
+      <div class="container strip-wrap reveal">
+        <h2 data-i18n="strip.title">Stop By or Call Now for Fresh Food Anytime</h2>
+        <a href="tel:+971501234567" class="btn btn-gold" data-i18n="strip.cta">Call for Orders</a>
+      </div>
+    </section>
+
+    <section class="section ambience-section">
+      <div class="container ambience-wrap reveal">
+        <h2 class="section-title" data-i18n="ambience.title">Restaurant Ambience</h2>
+        <p class="section-sub" data-i18n="ambience.sub">Optional background atmosphere for an immersive feel.</p>
+        <button id="soundToggle" class="btn btn-ghost" aria-pressed="false">Play Ambience</button>
+        <audio id="ambienceAudio" loop preload="none">
+          <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_52f6fca66d.mp3?filename=restaurant-ambience-11085.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+    </section>
+
+    <section class="section popular-times-section">
+      <div class="container">
+        <h2 class="section-title reveal" data-i18n="popular.title">Popular Times</h2>
+        <p class="section-sub reveal" data-i18n="popular.sub">Usually busiest in the evening and late night.</p>
+        <div class="popular-chart reveal" aria-label="Popular times chart">
+          <div class="bar-wrap"><span>12 PM</span><div class="bar" style="--h:40%"></div></div>
+          <div class="bar-wrap"><span>3 PM</span><div class="bar" style="--h:55%"></div></div>
+          <div class="bar-wrap"><span>6 PM</span><div class="bar" style="--h:85%"></div></div>
+          <div class="bar-wrap"><span>9 PM</span><div class="bar" style="--h:100%"></div></div>
+          <div class="bar-wrap"><span>12 AM</span><div class="bar" style="--h:75%"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <h2 class="section-title" data-i18n="contact.title">Contact & Visit</h2>
+          <p><strong data-i18n="contact.phoneLabel">Phone:</strong> <a href="tel:+971501234567">+971 50 123 4567</a></p>
+          <p><strong data-i18n="contact.addressLabel">Address:</strong> <span data-i18n="contact.address">Alsala Rd, Um Laylah, Abu Dhabi</span></p>
+          <p><strong data-i18n="contact.timeLabel">Timings:</strong> <span data-i18n="contact.time">Open daily till 1 AM</span></p>
+          <a
+            class="btn btn-gold"
+            href="https://www.google.com/maps/search/?api=1&query=Alsala+Rd+Um+Laylah+Abu+Dhabi"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span data-i18n="contact.map">Open in Maps</span>
+          </a>
+        </div>
+        <div class="map-wrap reveal glass">
+          <iframe
+            title="Golden Triangle Restaurant Location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Alsala%20Rd%20Um%20Laylah%20Abu%20Dhabi&output=embed"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section form-section">
+      <div class="container form-wrap reveal glass">
+        <h2 class="section-title" data-i18n="form.title">Reserve / Enquire</h2>
+        <form id="leadForm" novalidate>
+          <label for="name" data-i18n="form.name">Name</label>
+          <input id="name" name="name" type="text" required />
+
+          <label for="phone" data-i18n="form.phone">Phone Number</label>
+          <input id="phone" name="phone" type="tel" required />
+
+          <label for="message" data-i18n="form.message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit" class="btn btn-gold" data-i18n="form.submit">Reserve / Enquire</button>
+          <p class="submit-hint" data-i18n="form.hint">After submit, we will open WhatsApp and your email draft for quick confirmation.</p>
+          <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Golden Triangle Restaurant - Premium Indian Food on the Abu Dhabi Highway</p>
+    </div>
+  </footer>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "Golden Triangle Restaurant",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Alsala Rd, Um Laylah",
+        "addressLocality": "Abu Dhabi",
+        "addressCountry": "AE"
+      },
+      "telephone": "+971501234567",
+      "servesCuisine": "Indian",
+      "openingHours": "Mo-Su 08:00-01:00",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.0",
+        "reviewCount": "124"
+      }
+    }
+  </script>
+  <script src="script.js" defer></script>
+</body>
+</html>
